@@ -1,4 +1,4 @@
-#### *Built <ins>without</ins> AI* 
+#### *Built <ins>WITHOUT</ins> AI* 
 
 (I'm not an AI hater, I just did <ins>not</ins> use it in this project)
 
