@@ -1,3 +1,8 @@
+#### *Built without AI* 
+
+(I'm not an AI hater, I just didn't use it in this project)
+
+-----
 # The OnyxRing Library for Inform 6, version 2
 The orLibrary is an extension framework, and a collection of extensions, for the Inform 6 compiler and Standard Library. 
 
