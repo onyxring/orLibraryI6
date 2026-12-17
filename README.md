@@ -1,6 +1,6 @@
-#### *Built without AI* 
+#### *Built <ins>without</ins> AI* 
 
-(I'm not an AI hater, I just didn't use it in this project)
+(I'm not an AI hater, I just did <ins>not</ins> use it in this project)
 
 -----
 # The OnyxRing Library for Inform 6, version 2
